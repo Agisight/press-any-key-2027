@@ -175,15 +175,15 @@ main[data-shot="7"] #words.coda{font-size:min(4.2vw,5.1svh);top:43%}
 const $=s=>document.querySelector(s),deck=$('#deck'),art=$('#drawing'),words=$('#words'),motion=matchMedia('(prefers-reduced-motion: reduce)');
 const lines=[
 ['My first language was Tuvan.', 'For most of the digital world, it didn’t exist.'],
-['I started looking for people, voices and data.', 'I wanted technology to understand us.'],
-['2027. My first day at OpenAI.', 'I brought my language with me.'],
+['I’ve worked with 50+ language communities.', 'I’ve also contributed to Gemini and iOS 27.'],
+['Next, I want to help OpenAI.', 'I can already picture my first day in 2027.'],
 ['What if ChatGPT could speak every human language?', 'Not 50. All 7,000+.'],
 ['Somewhere, a woman gets her dream job.', 'Her mother tongue is no longer a barrier.'],
 ['A patient describes her pain in her own language.', 'Her doctor understands every word.'],
 ['My grandma says “Экии” to her phone.', 'And for the first time, it answers in Tuvan.'],
 ['7,000+ human languages.', '7,000+ ways to be human.']];
 const closing=['My dream for 2027 is a world where nobody','has to change their language to be heard.'];
-const starts=[0,7,14,21,32,40,48,58,72];
+const starts=[0,6.5,14.5,21,32,40,48,58,72];
 const keys=Array.from('ҢӨҮӔҞӀ✦',(letter,i)=>{
  let b=document.createElement('button');b.textContent=letter;b.disabled=true;b.setAttribute('aria-label',i===6?'Space bar, replay finale':letter+' — '+lines[i+1][0]);deck.append(b);b.onclick=()=>start(i+1);return b});
 const bars=lines.map((_,i)=>{let el=document.createElement('i');el.style.flex=starts[i+1]-starts[i];$('#track').append(el);return el});
